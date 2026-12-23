@@ -2,7 +2,7 @@
 
 A web app that translates text between languages using the Azure AI Translator API, built with Python and Streamlit.
 
-streamlit link : https://codealphalanguage-translator-tool-stiffwbkw79h5j9vgob2ds.streamlit.app/#translation
+streamlit link : https://language-translator-tool-stiffwbkw79h5j9vgob2ds.streamlit.app/
 
 ## How it works
 
